@@ -1,6 +1,5 @@
 <!-- Moniruj Jaman - GitHub Profile README -->
 
-<!-- Animated SVG Header -->
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&center=true&vCenter=true&width=800&lines=Hi+I'm+Moniruj!+Senior+Software+Engineer;Coding+the+future+with+precision+and+passion" alt="Typing SVG" />
 </p>
@@ -9,16 +8,15 @@
 
 ## 👋 About Me
 
-I'm **Moniruj Jaman**, a Senior Software Engineer with a decade of experience architecting robust, scalable, and high-performance solutions. I thrive on solving complex problems, optimizing systems, and driving technical excellence in fast-paced environments.
+I'm **Md. Monirujjaman**, a Senior Software Engineer passionate about building scalable, high-performance software. I thrive on solving complex problems, leading teams, and architecting modern solutions that drive business impact. With expertise across .NET, cloud infrastructure, and cutting-edge frontends, I combine strong technical skills with a love for collaboration and continuous learning.
 
 ---
 
-## 🧑‍💻 Professional Summary
+## 🧑‍💼 Professional Summary
 
-- 🚀 **Expertise:** Full-stack development | System architecture | Cloud-native apps | DevOps automation
-- ⚡ **Languages:** TypeScript, Go, Python, Java, C#
-- 🏆 **Experience:** 10+ years in software engineering, leading teams and project delivery across fintech, cloud platforms, and SaaS.
-- 🛠️ **Strengths:** Architectural design, technical leadership, code quality, performance optimization, mentorship
+- 💼 **Experience:** 7+ years as a .NET and Full-Stack Developer; Senior Engineer, Team Lead, and Project Architect for industrial solutions in fintech, healthcare, and e-commerce.
+- 🚀 **Expertise:** Backend, Frontend, Cloud-Native Apps, CI/CD Automation, Scalable System Design, Team Leadership, Modern DevOps.
+- 🏆 **Approach:** Quality-driven development, domain-driven architecture, cross-functional teamwork, mentorship, and system optimization.
 
 ---
 
@@ -27,19 +25,19 @@ I'm **Moniruj Jaman**, a Senior Software Engineer with a decade of experience ar
 <table>
   <tr>
     <td align="center"><b>Frontend</b><br>
-      <img src="https://skillicons.dev/icons?i=react,angular,vue,typescript,scss,tailwind" />
+      <img src="https://skillicons.dev/icons?i=angular,react,html,css,scss,bootstrap,typescript,javascript" />
     </td>
     <td align="center"><b>Backend</b><br>
-      <img src="https://skillicons.dev/icons?i=go,python,nodejs,java,csharp" />
+      <img src="https://skillicons.dev/icons?i=dotnet,csharp,python,java,nodejs" />
     </td>
-    <td align="center"><b>DevOps & Cloud</b><br>
-      <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,terraform,githubactions" />
+    <td align="center"><b>Cloud & DevOps</b><br>
+      <img src="https://skillicons.dev/icons?i=aws,azure,docker,githubactions,terraform" />
     </td>
     <td align="center"><b>Databases</b><br>
-      <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis" />
+      <img src="https://skillicons.dev/icons?i=mssql,postgres,mongodb,oracle,redis" />
     </td>
     <td align="center"><b>Tools</b><br>
-      <img src="https://skillicons.dev/icons?i=git,linux,figma,postman,visualstudio" />
+      <img src="https://skillicons.dev/icons?i=git,jira,grafana,figma,postman,vscode" />
     </td>
   </tr>
 </table>
@@ -48,24 +46,29 @@ I'm **Moniruj Jaman**, a Senior Software Engineer with a decade of experience ar
 
 ## 📌 Major Projects
 
-- [**FinSight**](https://github.com/monirujjaman-dev/finsight)  
-  *Cloud-native platform for real-time financial analytics and reporting.*
-  - Architecture: Microservices, Go, React, Kubernetes.
-  - Result: Improved data processing speed by 5x for enterprise clients.
+- [**Agent Banking Solution**](https://github.com/monirujjaman-dev/agent-banking)  
+  *Full-featured agent banking platform with core banking integration, biometric identity, distributed logging, and secure audit.*
+  - **Stack:** ASP.NET Core, Entity Framework, Oracle, Redis, BIO Identity, SOAP, SQS
+  - **Highlights:** N-Tier MVC architecture, integrated with national election commission, robust authentication.
 
-- [**DevSync**](https://github.com/monirujjaman-dev/devsync)  
-  *Automated CI/CD orchestration tool for multi-cloud deployments.*
-  - Architecture: Node.js, Docker, AWS/GCP.
-  - Result: Reduced deployment time by 80% for large-scale projects.
+- [**Khaas Food**](https://github.com/monirujjaman-dev/khaas-food)  
+  *Cloud e-commerce and inventory management for retail sector.*
+  - **Stack:** ABP.IO, ASP.NET Core, MSSQL, Azure Functions, Angular
+  - **Highlights:** Azure integration, serverless architecture, enterprise-grade scalability.
 
-- [**SecureKart**](https://github.com/monirujjaman-dev/securekart)  
-  *E-commerce platform engineered for security and scalability.*
-  - Architecture: Python (FastAPI), Angular, PostgreSQL, Terraform.
-  - Result: Achieved 99.99% uptime and seamless payment integrations.
+- [**10n Pay**](https://github.com/monirujjaman-dev/10npay)
+  *Electronic Money Transfer system using Oracle Flexcube Core Banking.*
+  - **Stack:** ASP.NET Core, MongoDB, PostgreSQL, DynamoDB, SQS, React, Docker
+  - **Highlights:** Modular monolith architecture, multi-service user auth, resilient notification system.
+
+- [**Hospital Management ERP**](https://github.com/monirujjaman-dev/hospital-erp)
+  *Comprehensive hospital management SaaS for patient, billing, inventory.*
+  - **Stack:** ASP.NET Core, Worker Service, Angular, Docker, CI/CD
+  - **Highlights:** Domain-Driven Design, secure payment, cloud-native queue/file storage.
 
 ---
 
-## ⚡ GitHub Stats
+## 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=monirujjaman-dev&show_icons=true&theme=calm" height="170" />
@@ -83,25 +86,33 @@ I'm **Moniruj Jaman**, a Senior Software Engineer with a decade of experience ar
 ```mermaid
 timeline
     title Professional Timeline
-    2015 : Joined as Software Engineer @ TechNova
-    2017 : Senior Backend Engineer @ CloudPeak
-    2019 : Lead Developer & Architect @ FinSight
-    2021 : Principal Engineer @ DevSync Platform
-    2024 : Senior Software Engineer @ SecureKart, Freelance & Consulting
+    2018 : Junior Software Engineer, Dapplesoft
+    2021 : Software Engineer, Dev Skill
+    2023 : Senior Software Engineer / Team Lead, Wafi Solutions
+    2024 : Senior Software Engineer / Team Lead, DataSoft
 ```
 
 ---
 
 ## 🌱 Currently Working On & Learning
 
-- Building scalable serverless solutions
-- Advanced observability & monitoring (Prometheus, Grafana, OpenTelemetry)
-- Exploring AI integration for productivity
-- Cloud Cost Optimization strategies
+- Serverless solutions & event-driven architecture (Azure Functions, AWS Lambda)
+- Advanced observability and distributed monitoring (Grafana, Kibana, OpenTelemetry)
+- Cloud-first security and cost optimization (S3, DynamoDB, App Insights)
+- Automated CI/CD pipelines for multi-cloud environments
 
 ---
 
-## 🤝 Connect With Me
+## 🎓 Education
+
+- **B.Sc., Computer Science & Engineering**
+  - Green University of Bangladesh (2019–2023) – CGPA: 3.35/4.00
+- **Diploma, Computer Science & Engineering**
+  - Infra Polytechnic Institute, Barisal (2012–2016) – CGPA: 3.46/4.00
+
+---
+
+## 🤝 Contact & Social
 
 <p align="center">
   <a href="mailto:monirujjaman.dev@gmail.com">
